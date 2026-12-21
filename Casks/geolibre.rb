@@ -1,14 +1,14 @@
 cask "geolibre" do
-  version "3.14.0"
+  version "3.15.0"
 
   on_arm do
-    sha256 "8e3a353e88d4e50b44c774374fa6040dd6432395b22bf2f8612ea4c99f4707e0"
+    sha256 "d2b65df947a84de813e135b756acf22ad677cbed96e78976eb2fe477cf864450"
 
     url "https://github.com/opengeos/GeoLibre/releases/download/v#{version}/GeoLibre.Desktop_#{version}_aarch64.dmg",
         verified: "github.com/opengeos/GeoLibre/"
   end
   on_intel do
-    sha256 "c9dc19cc8305073707e8048a3a58cf35dfa25ae8b59a4519fa64ef5755c06ed4"
+    sha256 "d4bba3dc3c979671e6f3bad3d4abf5dfd175edfb2d865a9d8311601b2b398e18"
 
     url "https://github.com/opengeos/GeoLibre/releases/download/v#{version}/GeoLibre.Desktop_#{version}_x64.dmg",
         verified: "github.com/opengeos/GeoLibre/"
